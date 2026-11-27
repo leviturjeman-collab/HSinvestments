@@ -1,0 +1,31 @@
+html.contact-modal-open{overflow:hidden}
+#contact-modal{box-sizing:border-box;width:min(700px,calc(100vw - 32px));max-width:700px;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:1px solid #72764a;border-radius:0;overflow:auto;color:#102b19;background:#f7f3e9;box-shadow:0 24px 100px #071a1759;scrollbar-width:thin;overscroll-behavior:contain}
+#contact-modal::backdrop{background:#071b18b8;backdrop-filter:blur(7px)}
+#contact-modal .contact-modal-inner{position:relative;margin:3px;padding:22px 48px 26px;border:1px solid #85855c;background:radial-gradient(ellipse at 20% 10%,#fffdf680,transparent 65%)}
+#contact-modal .contact-modal-close{position:absolute;right:15px;top:12px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:transparent;color:#102b19;font:300 38px/1 Manrope,sans-serif;cursor:pointer}
+#contact-modal .contact-modal-brand{text-align:center;margin:0 auto 14px;line-height:1;color:#555d32}
+#contact-modal .contact-modal-brand>span{display:block;font:500 52px/.95 var(--display,Georgia,serif);letter-spacing:-.05em}
+#contact-modal .contact-modal-brand small{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:8px;font:500 11px/1.4 Manrope,sans-serif;letter-spacing:.3em}
+#contact-modal .contact-modal-brand small:before,#contact-modal .contact-modal-brand small:after{content:'';height:1px;width:50px;background:#b99a73}
+#contact-modal h2{font:500 clamp(32px,3.2vw,46px)/1.08 var(--display,Georgia,serif);letter-spacing:-.03em;text-align:center;margin:0 0 8px;text-wrap:balance;color:#102718}
+#contact-modal #contact-modal-intro{font:italic 400 19px/1.4 var(--display,Georgia,serif);text-align:center;margin:0 0 22px;color:#203823}
+#contact-modal form{display:flex;flex-direction:column;gap:0;margin:0;padding:0}
+#contact-modal label{font:600 19px/1.25 var(--display,Georgia,serif);margin:0 0 5px;color:#132919}
+#contact-modal input,#contact-modal select,#contact-modal textarea{box-sizing:border-box;width:100%;min-height:44px;padding:10px 14px;margin:0 0 13px;border:1px solid #74774e;border-radius:5px;background:transparent;color:#203123;font:400 16px/1.35 Manrope,sans-serif;box-shadow:none}
+#contact-modal input::placeholder,#contact-modal textarea::placeholder{color:#6b6a59;opacity:1;font-family:var(--display,Georgia,serif);font-size:19px}
+#contact-modal textarea{resize:vertical;min-height:86px;max-height:180px}
+#contact-modal select{appearance:auto;padding-right:28px}
+#contact-modal .contact-modal-submit{border:0;border-radius:5px;background:#0c2c17;color:#f8f4e9;font:500 27px/1.2 var(--display,Georgia,serif);padding:13px 18px;min-height:52px;margin-top:6px;cursor:pointer;transition:background .2s}
+#contact-modal .contact-modal-submit:hover{background:#24492c}
+#contact-modal .contact-modal-note{font:italic 18px/1.3 var(--display,Georgia,serif);color:#64614e;text-align:center;margin:12px 0 18px}
+#contact-modal .contact-modal-status{font:400 13px/1.5 Manrope,sans-serif;color:#28432b;margin:0 0 12px;overflow-wrap:anywhere}
+#contact-modal .contact-modal-status:empty{display:none}
+#contact-modal .contact-modal-channels{display:grid;grid-template-columns:1fr 1fr;padding-top:18px;border-top:1px solid #94906f;gap:0}
+#contact-modal .contact-modal-channels a{display:flex;justify-content:center;align-items:center;gap:14px;min-height:42px;font:600 24px/1.3 var(--display,Georgia,serif);color:#12331c}
+#contact-modal .contact-modal-channels a+a{border-left:1px solid #94906f}
+#contact-modal .contact-modal-channels svg{width:28px;height:28px;flex:none}
+#contact-modal .contact-modal-channels span{border-bottom:1px solid currentColor}
+#contact-modal :is(a,button,input,select,textarea):focus-visible{outline:2px solid #7f843e;outline-offset:3px}
+@media(max-width:600px){#contact-modal{width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}#contact-modal .contact-modal-inner{padding:24px 22px}#contact-modal .contact-modal-brand>span{font-size:44px}#contact-modal h2{font-size:36px}#contact-modal #contact-modal-intro{font-size:18px;margin-bottom:20px}#contact-modal .contact-modal-close{right:5px;top:5px}#contact-modal .contact-modal-channels a{font-size:22px;gap:9px}#contact-modal .contact-modal-channels svg{width:24px;height:24px}}
+@media(max-height:780px) and (min-width:601px){#contact-modal .contact-modal-inner{padding:17px 42px}#contact-modal .contact-modal-brand>span{font-size:40px}#contact-modal .contact-modal-brand{margin-bottom:10px}#contact-modal h2{font-size:40px}#contact-modal #contact-modal-intro{margin-bottom:14px}#contact-modal input,#contact-modal select,#contact-modal textarea{margin-bottom:10px}#contact-modal textarea{min-height:70px}#contact-modal .contact-modal-note{margin:10px 0 14px}#contact-modal .contact-modal-channels{padding-top:12px}}
+header button.nav-contact{background:none;border:0;color:inherit;font-family:inherit;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:16px}

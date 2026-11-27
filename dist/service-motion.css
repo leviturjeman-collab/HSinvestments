@@ -1,0 +1,22 @@
+
+.service-panel{--service-x:0px;--service-y:0px;--service-zoom:1.025;--service-lift:0px}
+.service-panel .service-photo{transform:translate3d(0,calc(var(--service-y) + var(--service-lift)),0) scale(var(--service-zoom));transform-origin:50% 40%;transition:transform 1.2s cubic-bezier(.18,.7,.2,1),filter .8s}
+.service-panel .panel-copy{transition:transform .7s cubic-bezier(.18,.7,.2,1)}
+.service-panel .panel-number i{transform-origin:left;transition:transform .7s}
+.service-panel .panel-link>span{transition:transform .65s,background .5s,color .5s}
+.service-panel.service-arrive{animation:service-curtain 1.15s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--service-delay,0ms)}
+.service-arrive .panel-copy{animation:service-copy-in .95s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--service-delay,0ms) + 140ms)}
+.service-arrive .service-photo{animation:service-photo-in 1.7s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--service-delay,0ms)}
+@keyframes service-curtain{from{clip-path:inset(0 0 22% 0);opacity:.2}to{clip-path:inset(0);opacity:1}}
+@keyframes service-copy-in{from{opacity:0;translate:0 35px}to{opacity:1;translate:0 0}}
+@keyframes service-photo-in{from{translate:0 100px;opacity:.35}to{translate:0 0;opacity:1}}
+@media(hover:hover) and (pointer:fine){
+.service-panel:hover{--service-zoom:1.025;--service-lift:-28px}
+.service-panel:hover .service-photo{filter:saturate(1.08) brightness(1.07)}
+.service-panel:hover .panel-copy{transform:translateY(-10px)}
+.service-panel:hover .panel-number i{transform:scaleX(1.8)}
+.service-panel:hover .panel-link>span{transform:rotate(-12deg);background:var(--bronze);color:#172e29}
+}
+.service-panel:focus-within{--service-zoom:1.025;--service-lift:-28px}
+.service-panel:focus-within .panel-link>span{background:var(--bronze);color:#172e29}
+@media(prefers-reduced-motion:reduce){.service-panel,.service-panel .service-photo,.service-panel .panel-copy,.service-panel .panel-link>span,.service-panel .panel-number i{animation:none!important;transition:none!important;transform:none!important;translate:none!important;scale:none!important}}

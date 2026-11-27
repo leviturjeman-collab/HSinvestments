@@ -1,0 +1,53 @@
+/* Open-corner action buttons, matching the approved reference. */
+body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a){
+ --corner:17px;--stroke:1.5px;
+ display:inline-flex;align-items:center;justify-content:center;gap:18px;
+ position:relative;box-sizing:border-box;width:fit-content;max-width:100%;flex-shrink:0;min-height:52px;padding:14px 24px!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ font-family:Manrope,Arial,sans-serif!important;font-size:17px!important;font-weight:500!important;line-height:1.4;letter-spacing:0!important;text-decoration:none!important;
+ background-color:transparent!important;
+ background-image:linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor),linear-gradient(currentColor,currentColor)!important;
+ background-position:left top,right top,left bottom,right bottom,left top,right top,left bottom,right bottom!important;
+ background-size:var(--corner) var(--stroke),var(--corner) var(--stroke),var(--corner) var(--stroke),var(--corner) var(--stroke),var(--stroke) var(--corner),var(--stroke) var(--corner),var(--stroke) var(--corner),var(--stroke) var(--corner)!important;
+ background-repeat:no-repeat!important;
+ transition:background-size .4s ease,background-color .4s ease,transform .4s ease!important;
+}
+body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a):is(:hover,:focus-visible){
+ --corner:51%;background-color:color-mix(in srgb,currentColor 9%,transparent)!important;transform:none;
+}
+body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a):focus-visible{outline:2px solid currentColor;outline-offset:5px}
+body :is(.signature,.nav-contact,.panel-link)>span{width:auto;height:auto;min-width:0;display:inline-flex;align-items:center;border:0!important;border-radius:0;background:none!important;color:inherit!important;transform:none!important;padding:0;margin:0;font-size:24px;transition:translate .35s}
+body .panel-link>span{order:2}
+body :is(.signature,.nav-contact,.panel-link):hover>span{translate:3px -3px}
+body .text-link:after,body .text-link:before{display:none!important}
+body .panel-link:after{display:block}
+body .nav-contact{color:inherit;min-height:44px;padding:11px 18px!important;font-size:14px!important}
+body .gallery-controls button{color:inherit}
+body #contact-modal .contact-modal-submit{color:#12331c;font-size:18px!important;width:100%}
+body .panel-link{font-size:16px!important;gap:14px;padding:12px 17px!important}
+body .tour-actions button{width:auto}
+@media(max-width:680px){body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a){--corner:11px;font-size:14px!important;padding:12px 17px!important;min-height:44px;max-width:100%;}body .nav-contact{font-size:12px!important;padding:10px 12px!important}}
+@media(prefers-reduced-motion:reduce){body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a),body :is(.signature,.nav-contact,.text-link,.panel-link,.close-service,.filter-toggle,[id="reset"],.gallery-controls button,.tour-actions button,[id="tour-back"],[id="tour-next"],[id="tour-full"],[id="zoom-reset"],.contact-modal-submit,.mosaic-heading>a)>span{transition:none!important}}
+
+body .signature svg,body .nav-contact svg,body .panel-link svg,body .gallery-controls svg{width:22px!important;height:22px!important;flex:none;display:block}
+body :is(.signature,.nav-contact,.panel-link)>span{flex:0 0 auto;line-height:1;align-self:center}
+body .panel-link{position:static;white-space:nowrap;min-height:50px;color:#f4eee2}
+body .panel-link>span{font-size:23px!important}
+body .panel-copy{transform:none!important}
+body .panel-link:after{position:absolute;inset:0;z-index:3}
+body .text-link{white-space:normal;text-align:center}
+body .tour-actions{gap:12px;flex-wrap:wrap}
+body .tour-actions button{height:auto;min-width:48px;line-height:1.4}
+body :is(.signature,.text-link,.panel-link):active{opacity:.8}
+body #contact-modal .contact-modal-submit{width:100%;min-height:54px;color:#12331c}
+@media(max-width:680px){body .panel-link{font-size:15px!important}body .nav-contact{gap:10px}body .tour-actions{gap:8px}}
+
+/* Explicit contrast for each surface, including photographs and video. */
+body :is(header,.hero,.services-hero,.private-tour,.interlude,.people,.journey,.contact,footer,.service-panel,.assets-intro) :is(.signature,.nav-contact,.text-link,.panel-link,.gallery-controls button,.tour-actions button,[id="zoom-reset"]){color:#fffaf0!important}
+body :is(.featured-mosaic,.collection,.owners,.service-expanded,.detail-body) :is(.signature,.text-link,.filter-toggle,.close-service,[id="reset"],.mosaic-heading>a){color:#17382a!important}
+body .property-page .gallery-controls button,body.property-page .gallery-controls button{color:#17382a!important}
+body #contact-modal .contact-modal-submit{color:#17382a!important}
+body :is(.hero,.services-hero,.interlude,.tour-stage) :is(.signature,.text-link,.tour-actions button){background-color:rgba(9,28,22,.68)!important;text-shadow:0 1px 3px #0008;backdrop-filter:blur(5px)}
+body :is(.hero,.services-hero,.interlude,.tour-stage) :is(.signature,.text-link,.tour-actions button):is(:hover,:focus-visible){background-color:rgba(9,28,22,.85)!important}
+body :is(header,.private-tour,.people,.journey,.contact,footer,.service-panel,.assets-intro) :is(.signature,.nav-contact,.text-link,.panel-link):is(:hover,:focus-visible){background-color:#fffaf018!important}
+body :is(.featured-mosaic,.collection,.owners,.service-expanded,.detail-body) :is(.signature,.text-link,.filter-toggle,.close-service,[id="reset"],.mosaic-heading>a):is(:hover,:focus-visible){background-color:#17382a12!important}

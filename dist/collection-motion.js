@@ -1,0 +1,7 @@
+(() => {
+const preference=matchMedia('(prefers-reduced-motion: reduce)'),grid=document.querySelector('#properties');
+const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('is-visible');entry.target.classList.remove('is-entering');observer.unobserve(entry.target)}},{threshold:.08});
+function attach(){grid.querySelectorAll('.property').forEach((card,i)=>{if(card.dataset.motion)return;card.dataset.motion='ready';if(!preference.matches){card.classList.add('is-entering');card.style.transitionDelay=innerWidth>680?`${i%2*100}ms`:'0ms';observer.observe(card)}})}
+new MutationObserver(attach).observe(grid,{childList:true});attach();preference.addEventListener('change',()=>{if(preference.matches){grid.querySelectorAll('.property').forEach(c=>{c.classList.remove('is-entering');c.classList.add('is-visible')});observer.disconnect()}});
+const scenes=[...document.querySelectorAll('.intro,.people,.journey,.contact')];let pending=false;function scroll(){pending=false;if(preference.matches)return;for(const s of scenes){const r=s.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)continue;const p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));s.style.setProperty('--section-progress',p)}}addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(scroll)}},{passive:true});scroll();
+})();
