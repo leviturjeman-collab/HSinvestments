@@ -42,3 +42,5 @@ body .tour-actions{flex-wrap:wrap}
 body .contact h2{font-size:clamp(36px,9vw,52px)}
 }
 @media(max-width:370px){header .brand>span:last-child{font-size:9px!important}body header{gap:7px;padding-inline:10px!important}body header .nav-contact{font-size:11px!important}}
+
+@media(max-width:900px){body main nav{position:static!important;inset:auto!important;width:100%!important;transform:none!important;opacity:1!important;visibility:visible!important;z-index:auto!important;background:transparent!important;backdrop-filter:none!important;padding:0!important}body #tour-spaces{display:grid!important;max-height:300px;overflow-y:auto}}
